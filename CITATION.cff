@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use SIDScope, please cite the preprint below."
+type: software
+title: "SIDScope"
+authors:
+  - name: "SIDScope contributors"
+repository-code: "https://github.com/jdding/SIDscope"
+url: "https://jdding.github.io/sidscope/"
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "SIDScope: A Diagnostic Resource for Semantic-ID Interfaces in Generative Recommendation"
+  authors:
+    - family-names: Ding
+      given-names: Jiandong
+    - family-names: Qin
+      given-names: Huijie
+    - family-names: Wu
+      given-names: Tiandeng
+    - family-names: Cao
+      given-names: Yi
+  year: 2026
+  doi: "10.48550/arXiv.2608.18779"
+  url: "https://arxiv.org/abs/2608.18779"
+  notes: "arXiv:2608.18779 [cs.IR]"

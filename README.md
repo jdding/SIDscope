@@ -1,5 +1,7 @@
 # SIDScope
 
+[arXiv preprint](https://arxiv.org/abs/2608.18779) · [Research digest](https://jdding.github.io/sidscope/) · [CPU quickstart](https://jdding.github.io/resources/#sidscope) · [Citation](#citation)
+
 SIDScope is a resource package for auditing semantic-ID tokenizer artifacts
 before training or evaluating a downstream generative recommender. It does not
 train a tokenizer or generator. It checks an existing `item_id -> SID` mapping
@@ -409,3 +411,21 @@ The package verifier checks importability, the toy diagnostic, reviewer
 quickstart, compact evidence, and the reproducibility-matrix index from a clean
 checkout. On a typical laptop CPU, the bundled checks should finish in seconds
 to a few minutes, depending mostly on first-time dependency imports.
+
+## Citation
+
+If you use SIDScope, please cite the [preprint](https://arxiv.org/abs/2608.18779).
+[Machine-readable citation](CITATION.cff)
+
+```bibtex
+@misc{ding2026sidscope,
+  title         = {{SIDScope}: A Diagnostic Resource for Semantic-ID Interfaces in Generative Recommendation},
+  author        = {Jiandong Ding and Huijie Qin and Tiandeng Wu and Yi Cao},
+  year          = {2026},
+  eprint        = {2608.18779},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR},
+  doi           = {10.48550/arXiv.2608.18779},
+  url           = {https://arxiv.org/abs/2608.18779}
+}
+```
