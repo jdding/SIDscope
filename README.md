@@ -2,6 +2,8 @@
 
 [arXiv preprint](https://arxiv.org/abs/2608.18779) · [Research digest](https://jdding.github.io/sidscope/) · [CPU quickstart](https://jdding.github.io/resources/#sidscope) · [Citation](#citation)
 
+Research guide: [Does better catalog coverage mean an old checkpoint can retrieve new items?](https://jdding.github.io/research/semantic-ids/)
+
 SIDScope is a resource package for auditing semantic-ID tokenizer artifacts
 before training or evaluating a downstream generative recommender. It does not
 train a tokenizer or generator. It checks an existing `item_id -> SID` mapping
